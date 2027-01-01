@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Riiru&#39;s Blog</title>
+    <link>https://lilabshaar.github.io/posts/</link>
+    <description>Recent content in Posts on Riiru&#39;s Blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 01 Jan 2027 19:05:31 +0700</lastBuildDate>
+    <atom:link href="https://lilabshaar.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Posts</title>
+      <link>https://lilabshaar.github.io/posts/halo-dunia/</link>
+      <pubDate>Fri, 01 Jan 2027 19:05:31 +0700</pubDate>
+      <guid>https://lilabshaar.github.io/posts/halo-dunia/</guid>
+      <description>&lt;p&gt;Halo, dunia!&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
